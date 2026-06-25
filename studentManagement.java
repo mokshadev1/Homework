@@ -1,6 +1,5 @@
 public class studentManagement {
 
-    // Student Class
     static class Student {
         int studentId;
         String name;
@@ -12,7 +11,7 @@ public class studentManagement {
         String admissionDate;
         String status;
 
-        // Constructor
+        
         Student(int studentId, String name, String email, String mobile,
                 String course, String batch, double fees,
                 String admissionDate, String status) {
@@ -28,7 +27,7 @@ public class studentManagement {
             this.status = status;
         }
 
-        // Display Method
+        
         void display() {
             System.out.println("Student ID    : " + studentId);
             System.out.println("Name          : " + name);
@@ -45,7 +44,7 @@ public class studentManagement {
 
     public static void main(String[] args) {
 
-        // Creating 3 Student Objects
+
         Student s1 = new Student(
                 101,
                 "Deepanshu Lahoria",
@@ -82,7 +81,7 @@ public class studentManagement {
                 "Inactive"
         );
 
-        // Printing Details
+
         System.out.println("===== STUDENT DETAILS =====");
         s1.display();
         s2.display();
